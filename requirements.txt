@@ -1,0 +1,8 @@
+numpy>=2,<3
+pandas>=2.2,<3
+scipy>=1.13,<2
+statsmodels>=0.14.4,<0.15
+scikit-learn>=1.5,<2
+streamlit>=1.40,<2
+pyarrow>=18,<27
+pytest>=8,<9
